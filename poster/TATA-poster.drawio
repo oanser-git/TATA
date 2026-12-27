@@ -482,7 +482,7 @@
         </mxCell>
         <object id="proximity" label="" tooltip="The arrows show all four Attack B test data points moving closer to the centroid of the eight Attack A training data points. For each cluster, TATA compares the training and test distributions of distances to the nearest centroid of another class. Proximity is the largest one-sided Kolmogorov–Smirnov statistic across clusters.">
           <mxCell parent="three-scores" vertex="1" style="group;html=0;">
-            <mxGeometry x="135.827" y="1521.055" width="942.52" height="1006.37" as="geometry" />
+            <mxGeometry x="135.827" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="proximity-base-depth-1" parent="proximity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
@@ -715,10 +715,10 @@
           <mxGeometry x="235.433" y="316.142" width="48.819" height="48.819" as="geometry" />
         </mxCell>
         <mxCell id="proximity-name" parent="proximity" vertex="1" value="Proximity" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=74.803;">
-          <mxGeometry x="0.0" y="657.909" width="942.52" height="100.984" as="geometry" />
+          <mxGeometry x="0.0" y="640.192" width="942.52" height="100.984" as="geometry" />
         </mxCell>
         <mxCell id="proximity-question" parent="proximity" vertex="1" value="" style="group;html=0;">
-          <mxGeometry x="0.0" y="770.15" width="942.52" height="236.22" as="geometry" />
+          <mxGeometry x="0.0" y="778.024" width="942.52" height="236.22" as="geometry" />
         </mxCell>
         <mxCell id="proximity-question-test" parent="proximity-question" vertex="1" value="Measure how close" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=66.929;">
           <mxGeometry x="0.0" y="0.0" width="942.52" height="78.74" as="geometry" />
@@ -731,7 +731,7 @@
         </mxCell>
         <object id="diversity" label="" tooltip="The four teal circles keep the same 2–2 split as in Scarcity. The two Attack B test data points in each pair are now farther apart. TATA computes a normalized Vendi score from all pairwise similarities between test data points in each cluster, then averages the scores across clusters.">
           <mxCell parent="three-scores" vertex="1" style="group;html=0;">
-            <mxGeometry x="2232.677" y="1521.055" width="942.52" height="1006.37" as="geometry" />
+            <mxGeometry x="2232.677" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="diversity-base-depth-1" parent="diversity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
@@ -960,10 +960,10 @@
           <mxGeometry x="298.425" y="304.331" width="48.819" height="48.819" as="geometry" />
         </mxCell>
         <mxCell id="diversity-name" parent="diversity" vertex="1" value="Diversity" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=74.803;">
-          <mxGeometry x="0.0" y="657.909" width="942.52" height="100.984" as="geometry" />
+          <mxGeometry x="0.0" y="640.192" width="942.52" height="100.984" as="geometry" />
         </mxCell>
         <mxCell id="diversity-question" parent="diversity" vertex="1" value="" style="group;html=0;">
-          <mxGeometry x="0.0" y="770.15" width="942.52" height="236.22" as="geometry" />
+          <mxGeometry x="0.0" y="778.024" width="942.52" height="236.22" as="geometry" />
         </mxCell>
         <mxCell id="diversity-question-difference" parent="diversity-question" vertex="1" value="Measure how different" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=66.929;">
           <mxGeometry x="0.0" y="0.0" width="942.52" height="78.74" as="geometry" />
@@ -976,7 +976,7 @@
         </mxCell>
         <object id="scarcity" label="" tooltip="Two Attack B test data points are nearest to Attack A and two to Normal. This split is perfectly balanced even though the data points in each teal pair are close together. TATA averages this balance across all clusters.">
           <mxCell parent="three-scores" vertex="1" style="group;html=0;">
-            <mxGeometry x="1184.252" y="1521.055" width="942.52" height="1006.37" as="geometry" />
+            <mxGeometry x="1184.252" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="scarcity-base-depth-1" parent="scarcity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
@@ -1213,10 +1213,10 @@
           <mxGeometry x="174.409" y="304.331" width="48.819" height="48.819" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-name" parent="scarcity" vertex="1" value="Scarcity" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=74.803;">
-          <mxGeometry x="0.0" y="657.909" width="942.52" height="100.984" as="geometry" />
+          <mxGeometry x="0.0" y="640.192" width="942.52" height="100.984" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-question" parent="scarcity" vertex="1" value="" style="group;html=0;">
-          <mxGeometry x="0.0" y="770.15" width="942.52" height="236.22" as="geometry" />
+          <mxGeometry x="0.0" y="778.024" width="942.52" height="236.22" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-question-balance" parent="scarcity-question" vertex="1" value="Measure how evenly" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=66.929;">
           <mxGeometry x="0.0" y="0.0" width="942.52" height="78.74" as="geometry" />
@@ -1224,7 +1224,7 @@
         <mxCell id="scarcity-question-coverage" parent="scarcity-question" vertex="1" value="Attack B test data points" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#4D535A;fontSize=66.929;">
           <mxGeometry x="0.0" y="78.74" width="942.52" height="78.74" as="geometry" />
         </mxCell>
-        <mxCell id="scarcity-question-boundaries" parent="scarcity-question" vertex="1" value="cover both class boundaries." style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=66.929;">
+        <mxCell id="scarcity-question-boundaries" parent="scarcity-question" vertex="1" value="&lt;b&gt;cover&lt;/b&gt; both class &lt;b&gt;boundaries.&lt;/b&gt;" style="text;html=1;whiteSpace=nowrap;spacing=0;spacingTop=19;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=66.929;">
           <mxGeometry x="0.0" y="157.48" width="942.52" height="78.74" as="geometry" />
         </mxCell>
         <mxCell id="testbed-number" parent="testbed" vertex="1" value="3" style="ellipse;aspect=fixed;html=0;whiteSpace=nowrap;fillColor=#24596C;strokeColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#FFFFFF;fontStyle=1;fontSize=72.835;spacing=0;spacingBottom=18.898;spacingLeft=2.362;">
