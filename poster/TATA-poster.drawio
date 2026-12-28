@@ -20,7 +20,21 @@
           <mxGeometry as="geometry" x="133.858" y="365.158" width="92.52" height="92.52" />
         </mxCell>
         <mxCell id="original-test-heading" parent="original-test" vertex="1" value="Is the test set too similar to the training set?" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
-          <mxGeometry x="255.905" y="342.953" width="2921.26" height="111.614" as="geometry" />
+          <mxGeometry x="255.905" y="342.953" width="1929.134" height="111.614" as="geometry" />
+        </mxCell>
+        <object id="boundary-key" label="" tooltip="The dashed lines illustrate where the predicted class changes. They stay fixed across all seven plots. The experiment uses a random forest.">
+          <mxCell parent="original-test" vertex="1" style="group;html=0;">
+            <mxGeometry x="2242.52" y="351.055" width="952.756" height="107.48" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="boundary-key-line" parent="boundary-key" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=5.906;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0.0" y="60.354" />
+            <mxPoint as="targetPoint" x="171.26" y="60.354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="boundary-key-label" parent="boundary-key" vertex="1" value="Decision boundaries" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#545D66;fontSize=74.803;">
+          <mxGeometry x="204.724" y="0.0" width="748.031" height="100.984" as="geometry" />
         </mxCell>
         <object id="point-comparison" label="" tooltip="Filled markers represent training data points. Hollow markers represent test data points. All three views show the same projection, with each test data point inside its own class cluster.">
           <mxCell parent="original-test" vertex="1" style="group;html=0;">
@@ -29,6 +43,24 @@
         </object>
         <mxCell id="training-points" value="" parent="point-comparison" vertex="1" style="group;html=0;">
           <mxGeometry x="1.969" y="0.0" width="1007.874" height="834.205" as="geometry" />
+        </mxCell>
+        <mxCell id="training-points-boundary-a-normal" parent="training-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="555.09" y="87.862" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="training-points-boundary-a-b" parent="training-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="283.852" y="514.1" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="training-points-boundary-normal-b" parent="training-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="851.234" y="490.593" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="training-points-base-depth-1" parent="training-points" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.969;">
           <mxGeometry as="geometry" relative="1">
@@ -87,6 +119,24 @@
         <mxCell id="test-points" value="" parent="point-comparison" vertex="1" style="group;html=0;">
           <mxGeometry x="1082.677" y="0.0" width="1007.874" height="834.205" as="geometry" />
         </mxCell>
+        <mxCell id="test-points-boundary-a-normal" parent="test-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="555.09" y="87.862" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="test-points-boundary-a-b" parent="test-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="283.852" y="514.1" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="test-points-boundary-normal-b" parent="test-points" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="851.234" y="490.593" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="test-points-base-depth-1" parent="test-points" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.969;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="306.102" y="708.346" />
@@ -143,6 +193,24 @@
         </mxCell>
         <mxCell id="map-01" value="" parent="point-comparison" vertex="1" style="group;html=0;">
           <mxGeometry x="2163.386" y="0.0" width="1007.874" height="834.205" as="geometry" />
+        </mxCell>
+        <mxCell id="map-01-boundary-a-normal" parent="map-01" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="555.09" y="87.862" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="map-01-boundary-a-b" parent="map-01" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="283.852" y="514.1" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="map-01-boundary-normal-b" parent="map-01" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="851.234" y="490.593" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="map-01-base-depth-1" parent="map-01" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.969;">
           <mxGeometry as="geometry" relative="1">
@@ -488,6 +556,24 @@
             <mxGeometry x="135.827" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="proximity-boundary-a-normal" parent="proximity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="428.98" y="71.506" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proximity-boundary-a-b" parent="proximity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5.247 3.216 5.247 3.216 5.247 14.433 2.695 8.173 2.348 16.259 4.695 14.433;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="161.738" y="459.529" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proximity-boundary-normal-b" parent="proximity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="718.686" y="437.004" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="proximity-base-depth-1" parent="proximity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="159.449" y="637.511" />
@@ -737,6 +823,24 @@
             <mxGeometry x="2232.677" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="diversity-boundary-a-normal" parent="diversity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="428.98" y="71.506" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="diversity-boundary-a-b" parent="diversity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5.35 3.279 5.35 3.279 5.35 16.955 5.35 3.279 5.35 3.279 5.35 6.782 5.391 10.869;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="161.738" y="459.529" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="diversity-boundary-normal-b" parent="diversity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5.247 3.216 5.247 3.216 5.247 29.388 4.356 2.67 4.356 2.67 4.356 2.67 4.356 8.217;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="718.686" y="437.004" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="diversity-base-depth-1" parent="diversity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="159.449" y="637.511" />
@@ -982,6 +1086,24 @@
             <mxGeometry x="1184.252" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="scarcity-boundary-a-normal" parent="scarcity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="428.98" y="71.506" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="scarcity-boundary-a-b" parent="scarcity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=4.944 3.03 4.944 3.03 4.944 3.03 4.944 8.521 5.206 3.191 5.206 3.191 5.206 6.26 3.161 1.938 3.161 11.303;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="161.738" y="459.529" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="scarcity-boundary-normal-b" parent="scarcity" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=4.825 2.957 4.825 2.957 4.825 2.957 4.825 9.738 3.86 2.366 3.86 12.607 3.878 2.377 3.878 2.377 3.878 8.217;strokeColor=#78838E;strokeWidth=4.528;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="431.749" y="239.003" />
+            <mxPoint as="targetPoint" x="718.686" y="437.004" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="scarcity-base-depth-1" parent="scarcity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.772;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="159.449" y="637.511" />
@@ -1136,10 +1258,10 @@
           <mxGeometry x="687.26" y="220.429" width="49.89" height="49.89" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-count-attack-a" parent="scarcity" vertex="1" value="2 of 4" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=55.984;">
-          <mxGeometry x="55.118" y="400.905" width="169.291" height="76.142" as="geometry" />
+          <mxGeometry x="55.118" y="444.212" width="169.291" height="76.142" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-count-normal" parent="scarcity" vertex="1" value="2 of 4" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=55.984;">
-          <mxGeometry x="657.48" y="400.905" width="169.291" height="76.142" as="geometry" />
+          <mxGeometry x="657.48" y="444.212" width="169.291" height="76.142" as="geometry" />
         </mxCell>
         <mxCell id="scarcity-link-0" parent="scarcity" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=20.866;strokeColor=#24596C;strokeWidth=5.709;curved=1;">
           <mxGeometry as="geometry" relative="1">
@@ -1497,6 +1619,24 @@
             <mxGeometry x="2171.26" y="2687.89" width="1007.874" height="822.52" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="map-03-boundary-a-normal" parent="map-03" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="555.09" y="87.862" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="map-03-boundary-a-b" parent="map-03" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="283.852" y="514.1" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="map-03-boundary-normal-b" parent="map-03" value="" edge="1" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;dashed=1;dashPattern=5 3;strokeColor=#78838E;strokeWidth=4.803;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="557.733" y="265.559" />
+            <mxPoint as="targetPoint" x="851.234" y="490.593" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="map-03-base-depth-1" parent="map-03" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#D6DBDF;strokeWidth=1.969;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="306.102" y="708.346" />
