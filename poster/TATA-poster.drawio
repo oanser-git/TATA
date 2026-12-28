@@ -483,7 +483,7 @@
         <mxCell id="example-key-position-label" parent="example-key" vertex="1" value="Target positions" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=74.803;">
           <mxGeometry x="103.937" y="0.0" width="592.225" height="100.984" as="geometry" />
         </mxCell>
-        <object id="proximity" label="" tooltip="The arrows show all four Attack B test data points moving closer to the centroid of the eight Attack A training data points. For each cluster, TATA compares the training and test distributions of distances to the nearest centroid of another class. Proximity is the largest one-sided Kolmogorov–Smirnov statistic across clusters.">
+        <object id="proximity" label="" tooltip="For each cluster, TATA compares the training and test distributions of distances to the nearest centroid of another class. In this example, the arrows show all four Attack B test data points moving closer to the centroid of the eight Attack A training data points. Proximity is the largest one-sided Kolmogorov–Smirnov statistic across clusters.">
           <mxCell parent="three-scores" vertex="1" style="group;html=0;">
             <mxGeometry x="135.827" y="1521.055" width="942.52" height="1014.244" as="geometry" />
           </mxCell>
@@ -726,10 +726,10 @@
         <mxCell id="proximity-question-test" parent="proximity-question" vertex="1" value="Measure how close" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=66.929;">
           <mxGeometry x="0.0" y="0.0" width="942.52" height="78.74" as="geometry" />
         </mxCell>
-        <mxCell id="proximity-question-distance" parent="proximity-question" vertex="1" value="Attack B test data points are" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#4D535A;fontSize=66.929;">
+        <mxCell id="proximity-question-distance" parent="proximity-question" vertex="1" value="Attack B test data points are to" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#4D535A;fontSize=66.929;">
           <mxGeometry x="0.0" y="78.74" width="942.52" height="78.74" as="geometry" />
         </mxCell>
-        <mxCell id="proximity-question-training" parent="proximity-question" vertex="1" value="to Attack A training data points." style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#4D535A;fontSize=66.929;">
+        <mxCell id="proximity-question-training" parent="proximity-question" vertex="1" value="training data from other classes." style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#4D535A;fontSize=66.929;">
           <mxGeometry x="0.0" y="157.48" width="942.52" height="78.74" as="geometry" />
         </mxCell>
         <object id="diversity" label="" tooltip="The four teal circles keep the same 2–2 split as in Scarcity. The two Attack B test data points in each pair are now farther apart. TATA computes a normalized Vendi score from all pairwise similarities between test data points in each cluster, then averages the scores across clusters.">
