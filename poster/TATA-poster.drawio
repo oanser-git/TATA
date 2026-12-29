@@ -19,7 +19,7 @@
         <mxCell id="original-test-number" parent="original-test" vertex="1" value="1" style="ellipse;aspect=fixed;html=0;whiteSpace=nowrap;fillColor=#24596C;strokeColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#FFFFFF;fontStyle=1;fontSize=72.835;spacing=0;spacingBottom=18.898;spacingLeft=0.0;">
           <mxGeometry as="geometry" x="133.858" y="365.158" width="92.52" height="92.52" />
         </mxCell>
-        <mxCell id="original-test-heading" parent="original-test" vertex="1" value="Is the test set too similar to the training set?" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
+        <mxCell id="original-test-heading" parent="original-test" vertex="1" value="Are intrusion detection benchmarks &lt;span style=&quot;color:#C82C33&quot;&gt;too easy&lt;/span&gt;?" style="text;html=1;whiteSpace=nowrap;spacing=0;spacingTop=23;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
           <mxGeometry x="255.905" y="342.953" width="1929.134" height="111.614" as="geometry" />
         </mxCell>
         <object id="boundary-key" label="" tooltip="The dashed lines illustrate where the predicted class changes. They stay fixed across all seven plots. The experiment uses a random forest.">
@@ -539,7 +539,7 @@
         <mxCell id="three-scores-number" parent="three-scores" vertex="1" value="2" style="ellipse;aspect=fixed;html=0;whiteSpace=nowrap;fillColor=#24596C;strokeColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#FFFFFF;fontStyle=1;fontSize=72.835;spacing=0;spacingBottom=18.898;spacingLeft=2.362;">
           <mxGeometry as="geometry" x="133.858" y="1367.252" width="92.52" height="92.52" />
         </mxCell>
-        <mxCell id="three-scores-heading" parent="three-scores" vertex="1" value="Three measures of test set quality (example: Attack B)" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
+        <mxCell id="three-scores-heading" parent="three-scores" vertex="1" value="Three measures of &lt;span style=&quot;color:#C82C33&quot;&gt;test set difficulty&lt;/span&gt; (e.g., Attack B)" style="text;html=1;whiteSpace=nowrap;spacing=0;spacingTop=23;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
           <mxGeometry x="255.905" y="1345.047" width="2165.354" height="111.614" as="geometry" />
         </mxCell>
         <mxCell id="example-key" parent="three-scores" vertex="1" value="" style="group;html=0;">
@@ -1355,7 +1355,7 @@
         <mxCell id="testbed-number" parent="testbed" vertex="1" value="3" style="ellipse;aspect=fixed;html=0;whiteSpace=nowrap;fillColor=#24596C;strokeColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#FFFFFF;fontStyle=1;fontSize=72.835;spacing=0;spacingBottom=18.898;spacingLeft=2.362;">
           <mxGeometry as="geometry" x="133.858" y="2594.74" width="92.52" height="92.52" />
         </mxCell>
-        <mxCell id="testbed-heading" parent="testbed" vertex="1" value="Targeted augmentation with reinforcement learning" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
+        <mxCell id="testbed-heading" parent="testbed" vertex="1" value="&lt;span style=&quot;color:#C82C33&quot;&gt;Targeted augmentation&lt;/span&gt; with reinforcement learning" style="text;html=1;whiteSpace=nowrap;spacing=0;spacingTop=23;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Liberation Sans;fontColor=#25272B;align=left;fontSize=82.677;fontStyle=1;">
           <mxGeometry x="255.905" y="2572.535" width="2921.26" height="111.614" as="geometry" />
         </mxCell>
         <object id="rl-agent" label="" tooltip="The reinforcement learning (RL) agent observes the current test set and selects settings for the live testbed. The sliders illustrate delay, packet loss, jitter and packet duplication.">
@@ -1807,7 +1807,7 @@
             <mxGeometry x="549.213" y="3490.409" width="2188.976" height="196.85" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="feedback-from-map" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;endFill=0;endSize=23.622;strokeColor=#24596C;strokeWidth=6.299;">
+        <mxCell id="feedback-from-map" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=none;endFill=0;endSize=23.622;strokeColor=#4F5C68;strokeWidth=6.299;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint as="sourcePoint" x="2188.976" y="23.937" />
             <mxPoint as="targetPoint" x="1393.701" y="161.417" />
@@ -1816,7 +1816,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="feedback-to-agent" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=23.228;strokeColor=#24596C;strokeWidth=6.299;">
+        <mxCell id="feedback-to-agent" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=23.228;strokeColor=#4F5C68;strokeWidth=6.299;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint as="sourcePoint" x="874.016" y="161.417" />
             <mxPoint as="targetPoint" x="0.0" y="20.0" />
@@ -1825,34 +1825,46 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=59.055;" id="reward-label" value="Training reward">
+        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=59.055;" id="reward-label" value="Training reward">
           <mxGeometry x="901.575" y="112.008" width="464.567" height="79.134" as="geometry" />
         </mxCell>
-        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=74.803;" id="reward-proximity" value="Proximity">
-          <mxGeometry x="86.614" y="10.531" width="590.551" height="100.984" as="geometry" />
+        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=74.803;" id="reward-proximity" value="Proximity">
+          <mxGeometry x="135.118" y="10.531" width="590.551" height="100.984" as="geometry" />
         </mxCell>
-        <mxCell id="reward-proximity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=17.323;strokeColor=#24596C;strokeWidth=7.874;">
+        <mxCell id="reward-proximity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=16.535;strokeColor=#4F5C68;strokeWidth=10.236;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="sourcePoint" x="590.551" y="102.362" />
-            <mxPoint as="targetPoint" x="590.551" y="39.37" />
+            <mxPoint as="sourcePoint" x="627.244" y="98.425" />
+            <mxPoint as="targetPoint" x="729.606" y="33.465" />
+            <Array as="points">
+              <mxPoint x="662.677" y="62.992" />
+              <mxPoint x="686.299" y="82.677" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=74.803;" id="reward-scarcity" value="Scarcity">
-          <mxGeometry x="732.283" y="10.531" width="748.031" height="100.984" as="geometry" />
+        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=74.803;" id="reward-scarcity" value="Scarcity">
+          <mxGeometry x="700.787" y="10.531" width="748.031" height="100.984" as="geometry" />
         </mxCell>
-        <mxCell id="reward-scarcity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=17.323;strokeColor=#24596C;strokeWidth=7.874;">
+        <mxCell id="reward-scarcity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=16.535;strokeColor=#4F5C68;strokeWidth=10.236;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="sourcePoint" x="1289.37" y="102.362" />
-            <mxPoint as="targetPoint" x="1289.37" y="39.37" />
+            <mxPoint as="sourcePoint" x="1246.063" y="98.425" />
+            <mxPoint as="targetPoint" x="1348.425" y="33.465" />
+            <Array as="points">
+              <mxPoint x="1281.496" y="62.992" />
+              <mxPoint x="1305.118" y="82.677" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#24596C;fontSize=74.803;" id="reward-diversity" value="Diversity">
-          <mxGeometry x="1535.433" y="10.531" width="590.551" height="100.984" as="geometry" />
+        <mxCell parent="training-feedback" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=1;fontColor=#25272B;fontSize=74.803;" id="reward-diversity" value="Diversity">
+          <mxGeometry x="1423.937" y="10.531" width="590.551" height="100.984" as="geometry" />
         </mxCell>
-        <mxCell id="reward-diversity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=17.323;strokeColor=#24596C;strokeWidth=7.874;">
+        <mxCell id="reward-diversity-increase" parent="training-feedback" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=16.535;strokeColor=#4F5C68;strokeWidth=10.236;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="sourcePoint" x="2027.559" y="102.362" />
-            <mxPoint as="targetPoint" x="2027.559" y="39.37" />
+            <mxPoint as="sourcePoint" x="1904.252" y="98.425" />
+            <mxPoint as="targetPoint" x="2006.614" y="33.465" />
+            <Array as="points">
+              <mxPoint x="1939.685" y="62.992" />
+              <mxPoint x="1963.307" y="82.677" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell parent="tata-additions" vertex="1" style="group;html=0;" id="generated-points" value="">
