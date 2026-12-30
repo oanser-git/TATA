@@ -1970,7 +1970,7 @@
             <mxGeometry x="171.126" y="83.063" width="374.284" height="247.146" as="geometry" />
           </mxCell>
         </object>
-        <mxCell parent="precision-result" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=64.173;" id="method-original" value="Original test set">
+        <mxCell parent="precision-result" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=64.173;" id="method-original" value="Original">
           <mxGeometry x="131.417" y="305" width="453.702" height="86.634" as="geometry"/>
         </mxCell>
         <object id="value-tata" label="49%" tooltip="After TATA added benign SSH data points, mean macro-averaged precision fell to 49% (SD 5.9 percentage points), a drop of 42 percentage points.">
@@ -1978,7 +1978,7 @@
             <mxGeometry x="1068.764" y="83.063" width="374.284" height="247.146" as="geometry" />
           </mxCell>
         </object>
-        <mxCell parent="precision-result" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=64.173;" id="method-tata" value="Augmented test set">
+        <mxCell parent="precision-result" vertex="1" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Liberation Sans;fontStyle=0;fontColor=#25272B;fontSize=64.173;" id="method-tata" value="Augmented">
           <mxGeometry x="975.504" y="305" width="560.803" height="86.634" as="geometry"/>
         </mxCell>
         <mxCell id="precision-change" parent="precision-result" edge="1" value="" style="edgeStyle=none;rounded=0;html=0;startArrow=none;endArrow=open;endFill=0;endSize=47.244;strokeColor=#4D535A;strokeWidth=9.449;">
